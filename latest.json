@@ -1,23 +1,23 @@
 {
-  "version": "4.3.0",
-  "notes": "Halo Sobat Kreator FotoYu! 👋\nPembaruan ShotMate v4.3.0 siap digunakan dengan berbagai peningkatan:\n\n🚀 FITUR BARU:\n• Hapus Karya Terkunci Paket: Kini Anda bisa langsung menonaktifkan paket aktif sementara untuk menghapus foto atau folder yang terkunci, lalu mengaktifkan paketnya kembali secara otomatis.\n• Arsip Penjualan Tim (>90 Hari): Ringkasan penjualan event tim yang sudah lewat 90 hari otomatis diarsipkan ke disk agar histori performa tim tetap utuh.\n\n⚡ PENINGKATAN & OPTIMASI:\n• Kompresi Lebih Gesit di Perangkat Ringan: Batas pemakaian CPU saat kompresi dinaikkan agar laptop spesifikasi rendah dapat memproses antrean foto lebih cepat tanpa mengganggu proses unggah.\n\n🛠️ PERBAIKAN BUG & STABILITAS:\n• Sinkronisasi Antrean Resend & Data Event: Pesanan kirim ulang kini langsung tersinkronisasi antara lonceng notifikasi dan Babu Hi-Res, serta menjaga akurasi nama FotoTree pada transaksi paket.\n• Perbaikan bug dan optimalisasi stabilitas antarmuka.\n\nTerima kasih telah terus berkarya bersama FotoYu & ShotMate! ✨",
-  "pub_date": "2026-12-25T16:30:08Z",
+  "version": "4.3.1",
+  "notes": "Halo Sobat Kreator FotoYu! 👋\nPembaruan ShotMate v4.3.1 siap digunakan dengan berbagai peningkatan:\n\n🚀 FITUR BARU:\n• Hapus Karya Pilihan (Multi-Select): Pilih dan hapus beberapa foto/video sekaligus di Daftar Karya lewat mode Pilih, Shift+Klik rentang, dan Pilih Halaman Ini.\n• Notifikasi Pesan Pembeli: Pantau chat masuk pembeli FotoYu langsung dari Lonceng Notifikasi dengan tab Pesan terpisah, notifikasi desktop, dan pintasan cepat ke kotak masuk.\n\n🛠️ PERBAIKAN BUG & STABILITAS:\n• Deteksi Duplikat Lintas Perangkat: Perbaikan sidik jari berkas unggahan agar foto baru yang diunggah dari ShotMate Desktop, ShotMate Android, maupun FotoYu resmi kini terdeteksi duplikat secara konsisten.\n• Penyegaran tampilan installer resmi ShotMate serta perbaikan bug dan optimalisasi stabilitas antarmuka.\n\nTerima kasih telah terus berkarya bersama FotoYu & ShotMate! ✨",
+  "pub_date": "2026-12-29T02:20:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0tRS0wzTkt4NWdBeldiVDlLN1g2dmZmNkYzOXdqeTdpZEU2LyswUmtWUUFNV1NZdW12RmNZWkdNZXM1UEVGMXcrU0hIem5XWHh6amlOUmNtNWE4a0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE1Nzg4CWZpbGU6U2hvdE1hdGVfNC4zLjBfeDY0LXNldHVwLmV4ZQprVDBiYWxWMU5GaEE1MVNOWiswZnRNMXJLbmtkK3ZIZVZwaHlOK0ZhRW5WdGROQzRVU1hHMFExZFY1M1BEMUk4TXl4UFRGaGljZUJ1N1Y4V0M3aGNBZz09Cg==",
-      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.0/ShotMate_4.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK1B0UzE1Z3R0THNlVVREMHJYUHRNVDZyTXlSS1lpTmpsUkU2Y1oyL3JwenJBTUZ2WlpzTDNHWG9MamdkbzNDM0dnUEFpZmh6ZCtXVUl4N21qWkR3SVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEwNzI4CWZpbGU6U2hvdE1hdGVfNC4zLjFfeDY0LXNldHVwLmV4ZQpnTUpkcDF6OXBHUWlZcjdrTDE3bWNFM1hGSHR2VW9rVTNWL3MxMTJaZEdNUjA5c1l0SFcvblZrWXQ0RGVYcU54RzVVRXk2KzZxdktFM3dPOExUN3pBZz09Cg==",
+      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.1/ShotMate_4.3.1_x64-setup.exe"
     },
     "darwin-universal": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0lBS3BwN3poeElNWlZIdmVtSXRPcWkrWko3dlNsbnhqZk5MdWVmOHk5UHV2Y3lhOGJuQUVTWEZmeDZTS0Z5bUliWGlrSGlpNldGZGU1M05BRGtyOGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE2MDE1CWZpbGU6U2hvdE1hdGVfNC4zLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKUGtBQWFoU2FXVFNmWmFzM1h3VUc1Y2tpWXR5MTdSSDRINnBHUTJ3ZGtNYTZvZTZkWFIvSndrSFNadWE1Vm9wbTdTSnJFL1VMc3k2ZnpOY1RLN3JjQ3c9PQo=",
-      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.0/ShotMate_4.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0Rsc2t5eGh3Mi9VZU9tcnVqYmgwb01McFR3MnFFaDJRVUtZcndyUnZ4Y1ZGR3JtbHdPbkZPc0I4M00wK0pMLzV1S1dkV1A4SE8zaSs2OGFrUFg5SGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEwNzIwCWZpbGU6U2hvdE1hdGUuYXBwLnRhci5negpxdTZiZjZpMUxGcWZEa0Qvc3hMZGw0QUh0bzc4V0ZtYWdsTEhySzFQRU5yK3dkR21jT2tMQ1ZQd1RrMUNmSzdhTlNMZk1VWURqTkxNQUtGd2k0bk1EZz09Cg==",
+      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.1/ShotMate_4.3.1_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0lBS3BwN3poeElNWlZIdmVtSXRPcWkrWko3dlNsbnhqZk5MdWVmOHk5UHV2Y3lhOGJuQUVTWEZmeDZTS0Z5bUliWGlrSGlpNldGZGU1M05BRGtyOGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE2MDE1CWZpbGU6U2hvdE1hdGVfNC4zLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKUGtBQWFoU2FXVFNmWmFzM1h3VUc1Y2tpWXR5MTdSSDRINnBHUTJ3ZGtNYTZvZTZkWFIvSndrSFNadWE1Vm9wbTdTSnJFL1VMc3k2ZnpOY1RLN3JjQ3c9PQo=",
-      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.0/ShotMate_4.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0Rsc2t5eGh3Mi9VZU9tcnVqYmgwb01McFR3MnFFaDJRVUtZcndyUnZ4Y1ZGR3JtbHdPbkZPc0I4M00wK0pMLzV1S1dkV1A4SE8zaSs2OGFrUFg5SGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEwNzIwCWZpbGU6U2hvdE1hdGUuYXBwLnRhci5negpxdTZiZjZpMUxGcWZEa0Qvc3hMZGw0QUh0bzc4V0ZtYWdsTEhySzFQRU5yK3dkR21jT2tMQ1ZQd1RrMUNmSzdhTlNMZk1VWURqTkxNQUtGd2k0bk1EZz09Cg==",
+      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.1/ShotMate_4.3.1_universal.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0lBS3BwN3poeElNWlZIdmVtSXRPcWkrWko3dlNsbnhqZk5MdWVmOHk5UHV2Y3lhOGJuQUVTWEZmeDZTS0Z5bUliWGlrSGlpNldGZGU1M05BRGtyOGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjE2MDE1CWZpbGU6U2hvdE1hdGVfNC4zLjBfdW5pdmVyc2FsLmFwcC50YXIuZ3oKUGtBQWFoU2FXVFNmWmFzM1h3VUc1Y2tpWXR5MTdSSDRINnBHUTJ3ZGtNYTZvZTZkWFIvSndrSFNadWE1Vm9wbTdTSnJFL1VMc3k2ZnpOY1RLN3JjQ3c9PQo=",
-      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.0/ShotMate_4.3.0_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNm9sUEpndEduK0Rsc2t5eGh3Mi9VZU9tcnVqYmgwb01McFR3MnFFaDJRVUtZcndyUnZ4Y1ZGR3JtbHdPbkZPc0I4M00wK0pMLzV1S1dkV1A4SE8zaSs2OGFrUFg5SGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTEwNzIwCWZpbGU6U2hvdE1hdGUuYXBwLnRhci5negpxdTZiZjZpMUxGcWZEa0Qvc3hMZGw0QUh0bzc4V0ZtYWdsTEhySzFQRU5yK3dkR21jT2tMQ1ZQd1RrMUNmSzdhTlNMZk1VWURqTkxNQUtGd2k0bk1EZz09Cg==",
+      "url": "https://github.com/GetDuvy/shotmate-releases/releases/download/v4.3.1/ShotMate_4.3.1_universal.app.tar.gz"
     }
   }
 }
