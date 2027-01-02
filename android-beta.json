@@ -1,0 +1,11 @@
+{
+    "versionCode":  3,
+    "versionName":  "1.0.0-alpha.3",
+    "minSupportedVersionCode":  0,
+    "apkUrl":  "https://github.com/GetDuvy/shotmate-releases/releases/download/android-v1.0.0-alpha.3/ShotMate-Android-1.0.0-alpha.3.apk",
+    "apkSizeBytes":  7454828,
+    "sha256":  "0de706f686a541b8f2a15c10537c5a8c0992437b8e5f8df0c0ed3b6dcc291810",
+    "releaseNotes":  "Halo Sobat Kreator FotoYu! 👋 Pembaruan ShotMate Android v1.0.0-alpha.3 siap digunakan:\n\n🚀 FITUR BARU:\n• Impor Folder Tanpa Batas 4.000 Berkas: Kini Anda dapat memindai dan mengunggah seluruh isi 1 folder (4.000–20.000+ foto/video) dalam satu batch dengan penghitung progres langsung.\n• Live Tethering Tanpa Batas Jumlah Foto: Batas 4.000 file per sesi tethering dihapus; penggunaan ruang penyimpanan tetap dijaga otomatis oleh sistem pengaman memori.\n• Pre-Filter Duplikat Otomatis \u0026 Opsi Impor Ulang: Berkas yang sudah pernah diunggah (30 hari terakhir) atau sedang berada di antrean aktif langsung dilewati saat impor folder tanpa membaca isi file. Jika seluruh folder sudah pernah diunggah, tersedia dialog konfirmasi untuk Tetap Impor Ulang.\n\n⚡ PENINGKATAN \u0026 OPTIMASI:\n• Pemindaian 1 Folder Datar (Tanpa Subfolder): Mencegah salah pilih folder induk lintas event dan menampilkan panduan nama subfolder saat memilih folder seperti DCIM/.\n• Urutan Natural Deterministik \u0026 Performa Batch Besar: Berkas diurutkan rapi berdasarkan nama (IMG_9 sebelum IMG_10), serta peningkatan indeks database agar antrean ribuan foto tetap ringan dan responsif.\n• Deteksi Sumber Penyimpanan Lebih Akurat: Impor folder dari penyimpanan internal maupun SD card/USB-OTG kini dikenali dengan benar.\n• Deduplikasi MD5 Lokal untuk Video: Video duplikat dilewati otomatis sebelum proses ekstraksi frame.\n\n🛠️ PERBAIKAN BUG \u0026 STABILITAS:\n• Perbaikan reset timer durasi unggah saat berpindah ke batch baru atau memulai sesi tethering baru.\n• Perbaikan pelepasan izin akses folder agar tidak memutus batch aktif lain pada folder yang sama.\n• Perbaikan bug dan peningkatan stabilitas antarmuka.\n\nTerima kasih telah terus berkarya bersama FotoYu \u0026 ShotMate! ✨",
+    "publishedAt":  "2027-01-02T03:58:13Z",
+    "channel":  "beta"
+}
